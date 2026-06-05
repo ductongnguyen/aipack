@@ -1,0 +1,7 @@
+aipack
+aipack.exe
+docs/AI_CONTEXT_INPUT.md
+coverage/
+dist/
+build/
+*.test

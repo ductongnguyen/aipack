@@ -1,0 +1,4 @@
+# Add project-specific files that should never be packed.
+tmp/
+*.log
+local-notes/
